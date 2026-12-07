@@ -1,0 +1,1491 @@
+/* ==============================
+   ROOT VARIABLES
+================================= */
+
+:root {
+    --primary-color: #164E52;
+    --secondary-color: #B77B55;
+
+    --background-color: #F8F1E7;
+    --text-color: #342B26;
+
+    --white-color: #FFFFFF;
+    --border-color: #E5D7C8;
+
+    --heading-font: 'Cormorant Garamond', serif;
+    --body-font: 'Lato', sans-serif;
+}
+
+/* ==============================
+   GLOBAL RESET
+================================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: var(--body-font);
+    font-size: 16px;
+    font-weight: 400;
+    line-height: 1.7;
+    color: var(--text-color);
+    background-color: var(--background-color);
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+    font-family: var(--heading-font);
+    font-weight: 600;
+    line-height: 1.2;
+    color: var(--primary-color);
+}
+
+p {
+    font-family: var(--body-font);
+    font-weight: 400;
+    color: var(--text-color);
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+img {
+    max-width: 100%;
+    display: block;
+}
+
+button {
+    font-family: var(--body-font);
+    cursor: pointer;
+    border: none;
+}
+
+/* ==============================
+   COMMON BUTTON STYLES
+================================= */
+
+.primary-btn {
+    background-color: var(--primary-color);
+    color: var(--white-color);
+    padding: 13px 28px;
+    border: 1px solid var(--primary-color);
+    border-radius: 6px;
+    font-size: 16px;
+    font-weight: 600;
+    transition: all 0.3s ease;
+}
+
+.primary-btn:hover {
+    background-color: var(--secondary-color);
+    border-color: var(--secondary-color);
+    color: var(--white-color);
+}
+
+.secondary-btn {
+    background-color: var(--secondary-color);
+    color: var(--white-color);
+    padding: 13px 28px;
+    border: 1px solid var(--secondary-color);
+    border-radius: 6px;
+    font-size: 16px;
+    font-weight: 600;
+    transition: all 0.3s ease;
+}
+
+.secondary-btn:hover {
+    background-color: var(--primary-color);
+    border-color: var(--primary-color);
+    color: var(--white-color);
+}
+
+
+/* ==============================
+   COMMON SECTION HEADING
+================================= */
+
+.section-heading {
+    text-align: center;
+    margin-bottom: 50px;
+}
+
+.section-subtitle {
+    display: inline-block;
+    font-family: var(--body-font);
+    font-size: 15px;
+    font-weight: 600;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    color: var(--secondary-color);
+    margin-bottom: 12px;
+}
+
+.section-heading h2 {
+    font-family: var(--heading-font);
+    font-size: 42px;
+    font-weight: 600;
+    color: var(--primary-color);
+    margin-bottom: 15px;
+}
+
+.section-heading p {
+    font-size: 17px;
+    font-weight: 400;
+    color: var(--text-color);
+    max-width: 650px;
+    margin: 0 auto;
+    line-height: 1.7;
+}
+
+
+/* ==============================
+   COMMON SECTION SPACING
+================================= */
+
+section {
+    padding: 80px 0;
+}
+
+.container {
+    width: 100%;
+    max-width: 1320px;
+    margin: 0 auto;
+    padding: 0 15px;
+}
+
+/* ==============================
+   COMMON IMAGE STYLES
+================================= */
+
+.image-wrapper {
+    overflow: hidden;
+    border-radius: 8px;
+}
+
+.image-wrapper img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.5s ease;
+}
+
+.image-wrapper:hover img {
+    transform: scale(1.05);
+}
+
+/* ==============================
+   COMMON CARD STYLES
+================================= */
+
+.common-card {
+    background-color: var(--white-color);
+    border: 1px solid var(--border-color);
+    border-radius: 8px;
+    overflow: hidden;
+    transition: all 0.3s ease;
+}
+
+.common-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 25px rgba(52, 43, 38, 0.08);
+}
+
+/* ==============================
+   COMMON OUTLINE BUTTON
+================================= */
+
+.outline-btn {
+    display: inline-block;
+    background-color: transparent;
+    color: var(--primary-color);
+    padding: 13px 28px;
+    border: 1px solid var(--primary-color);
+    border-radius: 6px;
+    font-size: 16px;
+    font-weight: 600;
+    transition: all 0.3s ease;
+}
+
+.outline-btn:hover {
+    background-color: var(--primary-color);
+    color: var(--white-color);
+}
+
+/* ==============================
+   COMMON SECTION LINK
+================================= */
+
+.section-link {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    color: var(--secondary-color);
+    font-size: 16px;
+    font-weight: 600;
+    transition: all 0.3s ease;
+}
+
+.section-link:hover {
+    color: var(--primary-color);
+}
+
+/* ==============================
+   SELECTION & SCROLLBAR
+================================= */
+
+::selection {
+    background-color: var(--primary-color);
+    color: var(--white-color);
+}
+
+::-webkit-scrollbar {
+    width: 8px;
+}
+
+::-webkit-scrollbar-track {
+    background-color: var(--background-color);
+}
+
+::-webkit-scrollbar-thumb {
+    background-color: var(--secondary-color);
+    border-radius: 10px;
+}
+
+
+/* ==============================
+   AUTHENTICATION PAGES
+   ROYAL SAREE HOUSE
+================================= */
+
+.rsh-auth-body {
+    --auth-card-bg: #FFFFFF;
+    --auth-input-bg: #FFFFFF;
+
+    min-height: 100vh;
+    background-color: var(--background-color);
+    font-family: var(--body-font);
+    color: var(--text-color);
+}
+
+/* ==============================
+   TOP RIGHT CONTROLS
+================================= */
+
+.rsh-auth-top-controls {
+    position: relative;
+    z-index: 5;
+    width: 100%;
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+    gap: 12px;
+    padding: 25px 45px 0;
+}
+
+.rsh-auth-mode-btn {
+    min-width: 46px;
+    height: 44px;
+    padding: 0 12px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    color: var(--primary-color);
+    background-color: var(--white-color);
+    border: 1px solid var(--border-color);
+    border-radius: 6px;
+    font-family: var(--body-font);
+    font-size: 15px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.rsh-auth-mode-btn:hover {
+    color: var(--white-color);
+    background-color: var(--primary-color);
+    border-color: var(--primary-color);
+}
+
+.rsh-auth-mode-btn i {
+    font-size: 17px;
+}
+
+/* ==============================
+   MAIN AUTH LAYOUT
+================================= */
+
+.rsh-auth-main {
+    width: 100%;
+    min-height: calc(100vh - 69px);
+    padding: 35px 20px 65px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+/* ==============================
+   AUTH CARD
+================================= */
+
+.rsh-auth-card {
+    position: relative;
+    width: 100%;
+    max-width: 510px;
+    padding: 42px 48px;
+    background-color: var(--auth-card-bg);
+    border: 1px solid var(--border-color);
+    border-radius: 8px;
+    box-shadow: 0 15px 45px rgba(52, 43, 38, 0.08);
+}
+
+.rsh-register-card {
+    max-width: 550px;
+    margin: 15px 0;
+}
+
+/* ==============================
+   LOGO
+================================= */
+
+.rsh-auth-logo {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-bottom: 25px;
+}
+
+.rsh-auth-logo img {
+    width: 220px;
+    max-height: 95px;
+    object-fit: contain;
+}
+
+/* ==============================
+   AUTH HEADING
+================================= */
+
+.rsh-auth-heading {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.rsh-auth-heading h1 {
+    font-family: var(--heading-font);
+    font-size: 39px;
+    font-weight: 600;
+    line-height: 1.2;
+    color: var(--primary-color);
+    margin-bottom: 10px;
+}
+
+.rsh-auth-heading p {
+    color: var(--text-color);
+    font-size: 16px;
+    line-height: 1.7;
+}
+
+/* ==============================
+   FORM FIELDS
+================================= */
+
+.rsh-auth-form {
+    width: 100%;
+}
+
+.rsh-auth-field {
+    width: 100%;
+    margin-bottom: 21px;
+}
+
+.rsh-auth-field label {
+    display: block;
+    color: var(--primary-color);
+    font-size: 16px;
+    font-weight: 600;
+    margin-bottom: 9px;
+}
+
+.rsh-auth-input-wrap {
+    position: relative;
+    width: 100%;
+    height: 56px;
+}
+
+.rsh-auth-input-wrap input {
+    width: 100%;
+    height: 100%;
+    padding: 0 48px 0 45px;
+    color: var(--text-color);
+    background-color: var(--auth-input-bg);
+    border: 1px solid var(--border-color);
+    border-radius: 6px;
+    outline: none;
+    font-family: var(--body-font);
+    font-size: 16px;
+    transition: all 0.3s ease;
+}
+
+.rsh-auth-input-wrap input::placeholder {
+    color: #9B9188;
+}
+
+.rsh-auth-input-wrap input:focus {
+    border-color: var(--secondary-color);
+    box-shadow: 0 0 0 3px rgba(183, 123, 85, 0.10);
+}
+
+/* INPUT ICON */
+
+.rsh-auth-field-icon {
+    position: absolute;
+    top: 50%;
+    left: 16px;
+    z-index: 2;
+    color: var(--secondary-color);
+    font-size: 17px;
+    transform: translateY(-50%);
+    pointer-events: none;
+}
+
+/* PASSWORD EYE */
+
+.rsh-auth-password-toggle {
+    position: absolute;
+    top: 50%;
+    right: 15px;
+    z-index: 3;
+    padding: 5px;
+    color: #81766D;
+    background: transparent;
+    border: none;
+    font-size: 18px;
+    cursor: pointer;
+    transform: translateY(-50%);
+    transition: color 0.3s ease;
+}
+
+.rsh-auth-password-toggle:hover {
+    color: var(--secondary-color);
+}
+
+/* ==============================
+   REMEMBER AND FORGOT
+================================= */
+
+.rsh-auth-options {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    margin: 4px 0 25px;
+}
+
+.rsh-auth-remember {
+    display: inline-flex;
+    align-items: center;
+    gap: 9px;
+    color: var(--text-color);
+    font-size: 15px;
+    line-height: 1.5;
+    cursor: pointer;
+}
+
+.rsh-auth-remember input {
+    width: 16px;
+    height: 16px;
+    flex-shrink: 0;
+    accent-color: var(--primary-color);
+    cursor: pointer;
+}
+
+.rsh-auth-forgot {
+    color: var(--secondary-color);
+    font-size: 15px;
+    font-weight: 600;
+    transition: color 0.3s ease;
+}
+
+.rsh-auth-forgot:hover {
+    color: var(--primary-color);
+}
+
+/* ==============================
+   SUBMIT BUTTON
+================================= */
+
+.rsh-auth-submit {
+    width: 100%;
+    min-height: 57px;
+    padding: 14px 22px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+    color: var(--white-color);
+    background-color: var(--primary-color);
+    border: 1px solid var(--primary-color);
+    border-radius: 6px;
+    font-family: var(--body-font);
+    font-size: 17px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.rsh-auth-submit:hover {
+    color: var(--white-color);
+    background-color: var(--secondary-color);
+    border-color: var(--secondary-color);
+}
+
+.rsh-auth-submit i {
+    transition: transform 0.3s ease;
+}
+
+.rsh-auth-submit:hover i {
+    transform: translateX(5px);
+}
+
+/* ==============================
+   SOCIAL DIVIDER
+================================= */
+
+.rsh-auth-divider {
+    display: flex;
+    align-items: center;
+    gap: 13px;
+    margin: 28px 0 22px;
+}
+
+.rsh-auth-divider span {
+    flex: 1;
+    height: 1px;
+    background-color: var(--border-color);
+}
+
+.rsh-auth-divider p {
+    flex-shrink: 0;
+    color: var(--text-color);
+    font-size: 12px;
+    font-weight: 600;
+    letter-spacing: 1.3px;
+}
+
+/* ==============================
+   SOCIAL LOGIN BUTTONS
+================================= */
+
+.rsh-auth-social {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 15px;
+}
+
+.rsh-social-btn {
+    width: 53px;
+    height: 49px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border: 1px solid transparent;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.rsh-social-btn img {
+    width: 23px;
+    height: 23px;
+    object-fit: contain;
+}
+
+/* FACEBOOK OFFICIAL BLUE */
+
+.rsh-social-facebook {
+    background-color: #1877F2;
+    border-color: #1877F2;
+}
+
+.rsh-social-facebook img {
+    filter: brightness(0) invert(1);
+}
+
+/* APPLE */
+
+.rsh-social-apple {
+    background-color: #000000;
+    border-color: #000000;
+}
+
+.rsh-social-apple img {
+    filter: brightness(0) invert(1);
+}
+
+/* GOOGLE */
+
+.rsh-social-google {
+    background-color: #FFFFFF;
+    border-color: #DADCE0;
+}
+
+/* SOCIAL HOVER */
+
+.rsh-social-btn:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 6px 15px rgba(0, 0, 0, 0.12);
+}
+
+/* ==============================
+   REGISTER / LOGIN LINK
+================================= */
+
+.rsh-auth-register {
+    text-align: center;
+    margin-top: 28px;
+}
+
+.rsh-auth-register p {
+    color: var(--text-color);
+    font-size: 15px;
+}
+
+.rsh-auth-register a {
+    color: var(--secondary-color);
+    font-weight: 700;
+    margin-left: 4px;
+    transition: color 0.3s ease;
+}
+
+.rsh-auth-register a:hover {
+    color: var(--primary-color);
+}
+
+/* ==============================
+   TERMS AND CONDITIONS
+================================= */
+
+.rsh-register-terms {
+    align-items: flex-start;
+    margin: 5px 0 23px;
+}
+
+.rsh-register-terms input {
+    margin-top: 4px;
+}
+
+.rsh-register-terms a {
+    color: var(--secondary-color);
+    font-weight: 600;
+}
+
+/* ==============================
+   BACK TO HOME
+================================= */
+
+.rsh-auth-back-home {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 9px;
+    color: var(--primary-color);
+    font-size: 15px;
+    font-weight: 600;
+    margin-top: 24px;
+    transition: color 0.3s ease;
+}
+
+.rsh-auth-back-home:hover {
+    color: var(--secondary-color);
+}
+
+.rsh-auth-back-home i {
+    font-size: 13px;
+}
+
+/* ==============================
+   DARK MODE
+================================= */
+
+html.dark-mode .rsh-auth-body {
+    --auth-card-bg: #293735;
+    --auth-input-bg: #202E2C;
+}
+
+html.dark-mode .rsh-auth-card {
+    background-color: var(--auth-card-bg);
+    border-color: #52615C;
+    box-shadow: 0 15px 45px rgba(0, 0, 0, 0.2);
+}
+
+html.dark-mode .rsh-auth-heading h1 {
+    color: #FFFFFF;
+}
+
+html.dark-mode .rsh-auth-heading p {
+    color: #E4E2D9;
+}
+
+html.dark-mode .rsh-auth-field label {
+    color: #FFFFFF;
+}
+
+html.dark-mode .rsh-auth-input-wrap input {
+    color: #FFFFFF;
+    background-color: var(--auth-input-bg);
+    border-color: #52615C;
+}
+
+html.dark-mode .rsh-auth-input-wrap input::placeholder {
+    color: #AFAFA6;
+}
+
+html.dark-mode .rsh-auth-field-icon {
+    color: var(--secondary-color);
+}
+
+html.dark-mode .rsh-auth-password-toggle {
+    color: #D4D0C8;
+}
+
+html.dark-mode .rsh-auth-password-toggle:hover {
+    color: var(--secondary-color);
+}
+
+html.dark-mode .rsh-auth-remember {
+    color: #E4E2D9;
+}
+
+html.dark-mode .rsh-auth-forgot,
+html.dark-mode .rsh-auth-register a {
+    color: var(--secondary-color);
+}
+
+html.dark-mode .rsh-auth-divider p {
+    color: #D4D0C8;
+}
+
+html.dark-mode .rsh-auth-divider span {
+    background-color: #52615C;
+}
+
+html.dark-mode .rsh-social-google {
+    background-color: #FFFFFF;
+    border-color: #DADCE0;
+}
+
+html.dark-mode .rsh-auth-register p {
+    color: #E4E2D9;
+}
+
+html.dark-mode .rsh-auth-back-home {
+    color: #FFFFFF;
+}
+
+html.dark-mode .rsh-auth-back-home:hover {
+    color: var(--secondary-color);
+}
+
+html.dark-mode .rsh-register-terms {
+    color: #E4E2D9;
+}
+
+/* ==============================
+   RTL MODE
+================================= */
+
+html[dir="rtl"] .rsh-auth-body {
+    direction: rtl;
+}
+
+html[dir="rtl"] .rsh-auth-top-controls {
+    justify-content: flex-end;
+}
+
+html[dir="rtl"] .rsh-auth-input-wrap input {
+    direction: rtl;
+    text-align: right;
+    padding: 0 45px 0 48px;
+}
+
+html[dir="rtl"] .rsh-auth-field-icon {
+    left: auto;
+    right: 16px;
+}
+
+html[dir="rtl"] .rsh-auth-password-toggle {
+    right: auto;
+    left: 15px;
+}
+
+html[dir="rtl"] .rsh-auth-options {
+    direction: rtl;
+}
+
+html[dir="rtl"] .rsh-auth-remember {
+    direction: rtl;
+}
+
+html[dir="rtl"] .rsh-auth-register a {
+    margin-left: 0;
+    margin-right: 4px;
+}
+
+html[dir="rtl"] .rsh-auth-submit {
+    direction: rtl;
+}
+
+html[dir="rtl"] .rsh-auth-submit i {
+    transform: rotate(180deg);
+}
+
+html[dir="rtl"] .rsh-auth-submit:hover i {
+    transform: rotate(180deg) translateX(5px);
+}
+
+html[dir="rtl"] .rsh-auth-back-home {
+    direction: rtl;
+}
+
+html[dir="rtl"] .rsh-auth-back-home i {
+    transform: rotate(180deg);
+}
+
+/* ==============================
+   REDUCED MOTION
+================================= */
+
+@media (prefers-reduced-motion: reduce) {
+
+    .rsh-auth-body *,
+    .rsh-auth-body *::before,
+    .rsh-auth-body *::after {
+        transition-duration: 0.01ms !important;
+    }
+}
+
+
+/* ==============================
+   SOCIAL LOGIN BUTTONS
+================================= */
+
+.rsh-auth-social {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 15px;
+}
+
+.rsh-social-btn {
+    width: 53px;
+    height: 49px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border: 1px solid transparent;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+/* FACEBOOK */
+
+.rsh-social-facebook {
+    color: #FFFFFF;
+    background-color: #1877F2;
+    border-color: #1877F2;
+}
+
+.rsh-social-facebook i {
+    font-size: 23px;
+}
+
+/* APPLE */
+
+.rsh-social-apple {
+    color: #FFFFFF;
+    background-color: #000000;
+    border-color: #000000;
+}
+
+.rsh-social-apple i {
+    font-size: 24px;
+}
+
+/* GOOGLE */
+
+.rsh-social-google {
+    background-color: #FFFFFF;
+    border: 1px solid #DADCE0;
+}
+
+.rsh-social-google img {
+    width: 23px;
+    height: 23px;
+    object-fit: contain;
+}
+
+/* HOVER */
+
+.rsh-social-btn:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 6px 15px rgba(0, 0, 0, 0.12);
+}
+
+/* DARK MODE */
+
+html.dark-mode .rsh-social-google {
+    background-color: #FFFFFF;
+    border-color: #DADCE0;
+}
+
+html.dark-mode .rsh-social-facebook {
+    background-color: #1877F2;
+}
+
+html.dark-mode .rsh-social-apple {
+    background-color: #000000;
+}
+
+
+/* =========================================
+   AUTH PAGES - RESPONSIVE DESIGN
+   ROYAL SAREE HOUSE
+========================================= */
+
+
+/* =========================================
+   IPAD PRO - 1024 x 1366
+========================================= */
+
+@media (min-width: 993px) and (max-width: 1024px) {
+
+    .rsh-auth-top-controls {
+        padding: 25px 35px 0;
+    }
+
+    .rsh-auth-main {
+        min-height: calc(100vh - 69px);
+        padding: 35px 35px 60px;
+    }
+
+    .rsh-auth-card {
+        max-width: 560px;
+        padding: 43px 48px;
+    }
+
+    .rsh-register-card {
+        max-width: 590px;
+    }
+
+    .rsh-auth-logo img {
+        width: 215px;
+        max-height: 90px;
+    }
+
+    .rsh-auth-heading h1 {
+        font-size: 41px;
+    }
+
+    .rsh-auth-field {
+        margin-bottom: 22px;
+    }
+
+    .rsh-auth-input-wrap {
+        height: 57px;
+    }
+
+}
+
+
+/* =========================================
+   IPAD MINI - 768 x 1024
+========================================= */
+
+@media (min-width: 577px) and (max-width: 992px) {
+
+    .rsh-auth-top-controls {
+        padding: 22px 28px 0;
+        gap: 11px;
+    }
+
+    .rsh-auth-mode-btn {
+        min-width: 45px;
+        height: 44px;
+    }
+
+    .rsh-auth-main {
+        min-height: calc(100vh - 66px);
+        padding: 30px 28px 55px;
+        align-items: center;
+    }
+
+    .rsh-auth-card {
+        width: 100%;
+        max-width: 520px;
+        padding: 38px 38px;
+    }
+
+    .rsh-register-card {
+        max-width: 540px;
+        margin: 10px 0;
+    }
+
+    .rsh-auth-logo {
+        margin-bottom: 21px;
+    }
+
+    .rsh-auth-logo img {
+        width: 195px;
+        max-height: 85px;
+    }
+
+    .rsh-auth-heading {
+        margin-bottom: 27px;
+    }
+
+    .rsh-auth-heading h1 {
+        font-size: 37px;
+    }
+
+    .rsh-auth-heading p {
+        font-size: 16px;
+    }
+
+    .rsh-auth-field {
+        margin-bottom: 19px;
+    }
+
+    .rsh-auth-field label {
+        font-size: 16px;
+    }
+
+    .rsh-auth-input-wrap {
+        height: 55px;
+    }
+
+    .rsh-auth-input-wrap input {
+        font-size: 16px;
+    }
+
+    .rsh-auth-options {
+        gap: 10px;
+        margin-bottom: 23px;
+    }
+
+    .rsh-auth-remember,
+    .rsh-auth-forgot {
+        font-size: 15px;
+    }
+
+    .rsh-auth-submit {
+        min-height: 56px;
+        font-size: 17px;
+    }
+
+    .rsh-auth-divider {
+        margin: 25px 0 21px;
+    }
+
+    .rsh-auth-register {
+        margin-top: 25px;
+    }
+
+}
+
+
+/* =========================================
+   MOBILE - 360 x 800
+========================================= */
+
+@media (max-width: 576px) {
+
+    .rsh-auth-body {
+        min-height: 100vh;
+    }
+
+    /* TOP CONTROLS */
+
+    .rsh-auth-top-controls {
+        padding: 15px 16px 0;
+        gap: 9px;
+    }
+
+    .rsh-auth-mode-btn {
+        min-width: 41px;
+        width: 41px;
+        height: 41px;
+        padding: 0;
+        font-size: 14px;
+    }
+
+    .rsh-auth-mode-btn i {
+        font-size: 16px;
+    }
+
+
+    /* MAIN LAYOUT */
+
+    .rsh-auth-main {
+        min-height: auto;
+        padding: 20px 14px 35px;
+        display: flex;
+        align-items: flex-start;
+        justify-content: center;
+    }
+
+
+    /* AUTH CARD */
+
+    .rsh-auth-card {
+        width: 100%;
+        max-width: 430px;
+        padding: 27px 21px 30px;
+        border-radius: 8px;
+    }
+
+    .rsh-register-card {
+        max-width: 430px;
+        margin: 0;
+        padding: 27px 21px 30px;
+    }
+
+
+    /* LOGO */
+
+    .rsh-auth-logo {
+        margin-bottom: 19px;
+    }
+
+    .rsh-auth-logo img {
+        width: 175px;
+        max-height: 75px;
+    }
+
+
+    /* HEADING */
+
+    .rsh-auth-heading {
+        margin-bottom: 24px;
+    }
+
+    .rsh-auth-heading h1 {
+        font-size: 34px;
+        line-height: 1.15;
+        margin-bottom: 9px;
+    }
+
+    .rsh-auth-heading p {
+        font-size: 15px;
+        line-height: 1.6;
+        margin-bottom: 0;
+    }
+
+
+    /* FORM */
+
+    .rsh-auth-form {
+        width: 100%;
+    }
+
+    .rsh-auth-field {
+        margin-bottom: 18px;
+    }
+
+    .rsh-auth-field label {
+        font-size: 15px;
+        margin-bottom: 8px;
+    }
+
+    .rsh-auth-input-wrap {
+        height: 53px;
+    }
+
+    .rsh-auth-input-wrap input {
+        padding: 0 43px 0 42px;
+        font-size: 15px;
+    }
+
+    .rsh-auth-field-icon {
+        left: 13px;
+        font-size: 16px;
+    }
+
+    .rsh-auth-password-toggle {
+        right: 11px;
+        font-size: 17px;
+    }
+
+
+    /* REMEMBER AND FORGOT */
+
+    .rsh-auth-options {
+        align-items: center;
+        justify-content: space-between;
+        gap: 8px;
+        margin: 3px 0 22px;
+    }
+
+    .rsh-auth-remember {
+        gap: 7px;
+        font-size: 14px;
+    }
+
+    .rsh-auth-remember input {
+        width: 15px;
+        height: 15px;
+    }
+
+    .rsh-auth-forgot {
+        font-size: 14px;
+        text-align: right;
+    }
+
+
+    /* SUBMIT BUTTON */
+
+    .rsh-auth-submit {
+        min-height: 53px;
+        padding: 12px 15px;
+        gap: 9px;
+        font-size: 16px;
+    }
+
+
+    /* SOCIAL DIVIDER */
+
+    .rsh-auth-divider {
+        gap: 9px;
+        margin: 24px 0 19px;
+    }
+
+    .rsh-auth-divider p {
+        font-size: 11px;
+        letter-spacing: 1px;
+    }
+
+
+    /* SOCIAL BUTTONS */
+
+    .rsh-auth-social {
+        gap: 13px;
+    }
+
+    .rsh-social-btn {
+        width: 49px;
+        height: 47px;
+    }
+
+    .rsh-social-btn img {
+        width: 22px;
+        height: 22px;
+    }
+
+    .rsh-social-facebook i {
+        font-size: 21px;
+    }
+
+    .rsh-social-apple i {
+        font-size: 22px;
+    }
+
+
+    /* REGISTER LINK */
+
+    .rsh-auth-register {
+        margin-top: 23px;
+    }
+
+    .rsh-auth-register p {
+        font-size: 14px;
+        line-height: 1.7;
+        margin-bottom: 0;
+    }
+
+    .rsh-auth-register a {
+        margin-left: 3px;
+    }
+
+
+    /* TERMS */
+
+    .rsh-register-terms {
+        align-items: flex-start;
+        gap: 8px;
+        margin: 4px 0 21px;
+        font-size: 14px;
+        line-height: 1.6;
+    }
+
+    .rsh-register-terms input {
+        flex-shrink: 0;
+        margin-top: 5px;
+    }
+
+    .rsh-register-terms span {
+        min-width: 0;
+    }
+
+    .rsh-register-terms a {
+        display: inline;
+    }
+
+
+    /* BACK HOME */
+
+    .rsh-auth-back-home {
+        font-size: 14px;
+        margin-top: 21px;
+    }
+
+}
+
+
+/* =========================================
+   SMALL MOBILE - EXTRA WIDTH PROTECTION
+========================================= */
+
+@media (max-width: 380px) {
+
+    .rsh-auth-top-controls {
+        padding-left: 13px;
+        padding-right: 13px;
+    }
+
+    .rsh-auth-main {
+        padding-left: 11px;
+        padding-right: 11px;
+    }
+
+    .rsh-auth-card,
+    .rsh-register-card {
+        padding-left: 18px;
+        padding-right: 18px;
+    }
+
+    .rsh-auth-heading h1 {
+        font-size: 32px;
+    }
+
+    .rsh-auth-options {
+        gap: 6px;
+    }
+
+    .rsh-auth-remember,
+    .rsh-auth-forgot {
+        font-size: 13px;
+    }
+
+    .rsh-auth-input-wrap input {
+        font-size: 14px;
+    }
+
+}
+
+
+/* =========================================
+   RTL RESPONSIVE ADJUSTMENTS
+========================================= */
+
+@media (max-width: 576px) {
+
+    html[dir="rtl"] .rsh-auth-top-controls {
+        justify-content: flex-end;
+    }
+
+    html[dir="rtl"] .rsh-auth-input-wrap input {
+        padding: 0 42px 0 43px;
+        text-align: right;
+    }
+
+    html[dir="rtl"] .rsh-auth-field-icon {
+        left: auto;
+        right: 13px;
+    }
+
+    html[dir="rtl"] .rsh-auth-password-toggle {
+        right: auto;
+        left: 11px;
+    }
+
+    html[dir="rtl"] .rsh-auth-options {
+        direction: rtl;
+    }
+
+    html[dir="rtl"] .rsh-auth-forgot {
+        text-align: left;
+    }
+
+    html[dir="rtl"] .rsh-auth-register a {
+        margin-left: 0;
+        margin-right: 3px;
+    }
+
+}
+
+
+/* =========================================
+   DARK MODE - WHITE LOGO
+   Applies to all pages using logo.png
+========================================= */
+
+html.dark-mode img[src*="logo.png"] {
+    content: url("../images/logo-white.png");
+}
+
+/* =========================================
+   LOGIN & REGISTER - FULL PAGE DARK MODE
+========================================= */
+
+html.dark-mode,
+html.dark-mode body.rsh-auth-body {
+    background-color: #142724 !important;
+    color: #F5EEE6 !important;
+}
+
+/* Main page background */
+html.dark-mode .rsh-auth-main {
+    background-color: #142724 !important;
+}
+
+/* Auth card */
+html.dark-mode .rsh-auth-card {
+    background-color: #20332F !important;
+    border-color: #52615C !important;
+    box-shadow: 0 15px 45px rgba(0, 0, 0, 0.25) !important;
+}
+
+/* Top theme and RTL buttons */
+html.dark-mode .rsh-auth-mode-btn {
+    background-color: #20332F !important;
+    color: #FFFFFF !important;
+    border-color: #52615C !important;
+}
+
+html.dark-mode .rsh-auth-mode-btn:hover {
+    background-color: #B77B55 !important;
+    color: #FFFFFF !important;
+    border-color: #B77B55 !important;
+}
+
+/* Page scrollbar */
+html.dark-mode body.rsh-auth-body::-webkit-scrollbar-track {
+    background-color: #142724;
+}
+
+html.dark-mode body.rsh-auth-body::-webkit-scrollbar-thumb {
+    background-color: #B77B55;
+}
