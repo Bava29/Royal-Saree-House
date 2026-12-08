@@ -28032,3 +28032,132 @@ html[dir="rtl"] #rshBridePhone::placeholder {
         gap: 14px;
     }
 }
+
+/* =========================================
+   HOME 2 - SHOP BY FABRIC
+   IPAD PRO & IPAD MINI RESPONSIVE FIX
+========================================= */
+
+/* iPad Pro */
+@media (min-width: 993px) and (max-width: 1024px) {
+
+    .rsh-h2-fabric {
+        padding: 75px 35px;
+    }
+
+    .rsh-h2-fabric-container {
+        width: 100%;
+        max-width: 100%;
+    }
+
+    .rsh-h2-fabric-carousel {
+        width: 100%;
+        padding: 0;
+    }
+
+    .rsh-h2-fabric-viewport {
+        width: 100%;
+        overflow: visible;
+    }
+
+    .rsh-h2-fabric-track {
+        display: grid !important;
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+        gap: 25px;
+        width: 100% !important;
+        transform: none !important;
+    }
+
+    .rsh-h2-fabric-card {
+        width: 100% !important;
+        min-width: 0 !important;
+        max-width: 100%;
+        height: 370px;
+        flex: none !important;
+    }
+
+    .rsh-h2-fabric-card:nth-child(4) {
+        grid-column: 1 / 2;
+    }
+
+    .rsh-h2-fabric-card:nth-child(5) {
+        grid-column: 2 / 3;
+    }
+}
+
+
+/* iPad Mini */
+@media (min-width: 601px) and (max-width: 992px) {
+
+    .rsh-h2-fabric {
+        padding: 65px 30px;
+    }
+
+    .rsh-h2-fabric-container {
+        width: 100%;
+        max-width: 100%;
+    }
+
+    .rsh-h2-fabric-heading {
+        text-align: center;
+        margin-bottom: 35px;
+    }
+
+    .rsh-h2-fabric-heading p {
+        max-width: 600px;
+        margin: 0 auto;
+        text-align: center;
+    }
+
+    .rsh-h2-fabric-carousel {
+        width: 100%;
+        padding: 0;
+    }
+
+    .rsh-h2-fabric-viewport {
+        width: 100%;
+        overflow: visible;
+    }
+
+    .rsh-h2-fabric-track {
+        display: grid !important;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 25px;
+        width: 100% !important;
+        transform: none !important;
+    }
+
+    .rsh-h2-fabric-card {
+        width: 100% !important;
+        min-width: 0 !important;
+        max-width: 100%;
+        height: 390px;
+        flex: none !important;
+    }
+
+    .rsh-h2-fabric-card:nth-child(5) {
+        grid-column: 1 / -1;
+        width: calc(50% - 12.5px) !important;
+        justify-self: center;
+    }
+}
+
+@media (min-width: 993px) and (max-width: 1024px) {
+
+    .rsh-h2-fabric-track {
+        grid-template-columns: repeat(6, minmax(0, 1fr)) !important;
+        gap: 25px;
+    }
+
+    .rsh-h2-fabric-card {
+        grid-column: span 2;
+    }
+
+    .rsh-h2-fabric-card:nth-child(4) {
+        grid-column: 2 / span 2;
+    }
+
+    .rsh-h2-fabric-card:nth-child(5) {
+        grid-column: 4 / span 2;
+    }
+}
