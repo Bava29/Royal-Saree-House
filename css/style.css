@@ -643,6 +643,11 @@ html.dark-mode .rsh-mobile-link {
     color: var(--text-color);
 }
 
+html.dark-mode .rsh-mobile-link:hover,
+html.dark-mode .rsh-mobile-link.active {
+    color: var(--secondary-color);
+}
+
 html.dark-mode .rsh-mode-btn {
     color: var(--text-color);
     border-color: var(--border-color);
@@ -14279,7 +14284,8 @@ html[dir="rtl"] .rsh-perfect-cta-button:hover i {
 
 .rsh-bridal-catalog-image-label {
     position: absolute;
-    top: 17px;
+    top: auto;
+    bottom: 17px;
     left: 17px;
     padding: 9px 13px;
     color: #FFFFFF;
@@ -18457,6 +18463,19 @@ html[dir="rtl"] .rsh-location-directions-btn:hover i {
 
     .rsh-luxury-cta-content h2 {
         font-size: 46px;
+    }
+}
+
+/* Keep the Home 1 bestseller crown inside the image frame on mobile. */
+@media (max-width: 600px) {
+    .rsh-bestseller-model .rsh-model-corner-decoration {
+        right: 8px;
+        left: auto;
+    }
+
+    html[dir="rtl"] .rsh-bestseller-model .rsh-model-corner-decoration {
+        right: auto;
+        left: 8px;
     }
 }
 
@@ -28031,6 +28050,15 @@ html[dir="rtl"] #rshBridePhone::placeholder {
         align-items: flex-start;
         gap: 14px;
     }
+}
+
+/* Home 2 Our Promise label: align to the right in RTL only. */
+html[dir="rtl"] .rsh-h2-why-label {
+    width: 100%;
+    justify-content: flex-end !important;
+    margin-left: auto;
+    margin-right: 0;
+    text-align: right;
 }
 
 /* =========================================
