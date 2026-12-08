@@ -222,9 +222,9 @@ document.addEventListener("DOMContentLoaded", function () {
     if (!section || section.dataset.sliderInitialized) return;
     section.dataset.sliderInitialized = "true";
     const reviews = [
-        { name: "Divya S.", location: "Chennai", text: "Authentic collections and excellent service. The saree was exactly as shown!", portrait: "images/review-customer-1.jpg", profile: "images/review-profile-1.jpg" },
-        { name: "Meena R.", location: "Coimbatore", text: "The saree quality is absolutely beautiful! The fabric, finish and overall experience were beyond my expectations.", portrait: "images/review-customer-2.jpg", profile: "images/review-profile-2.jpg" },
-        { name: "Kavitha M.", location: "Erode", text: "A wonderful shopping experience! Great quality, beautiful designs and timely delivery.", portrait: "images/review-customer-3.jpg", profile: "images/review-profile-3.jpg" }
+        { name: "Divya S.", location: "Chennai", text: "More authentic collections and great excellent service. The saree was exactly like as shown in the image!", portrait: "images/review-customer-1.jpg", profile: "images/review-profile-1.jpg" },
+        { name: "Meena R.", location: "Coimbatore", text: "The saree quality is absolutely nice! The fabric, finish and experience were beyond my expectations.", portrait: "images/review-customer-2.jpg", profile: "images/review-profile-2.jpg" },
+        { name: "Kani M.", location: "Erode", text: "A wonderful shopping experience! Great quality, beautiful designs and timely delivery.", portrait: "images/review-customer-3.jpg", profile: "images/review-profile-3.jpg" }
     ];
     const cards = [...section.querySelectorAll(".rsh-review-card")];
     const dots = [...section.querySelectorAll(".rsh-review-dot")];
