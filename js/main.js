@@ -1267,7 +1267,7 @@ document.addEventListener("DOMContentLoaded", function () {
     const bridalColourData = {
 
         red: {
-            number: "01 / 06",
+            number: "01 / 09",
             name: "Classic Red",
             image: "images/bridal-colour-red.jpg",
             alt: "Bride wearing a classic red bridal saree",
@@ -1279,7 +1279,7 @@ document.addEventListener("DOMContentLoaded", function () {
         },
 
         maroon: {
-            number: "02 / 06",
+            number: "02 / 09",
             name: "Royal Maroon",
             image: "images/bridal-colour-maroon.jpg",
             alt: "Bride wearing a royal maroon bridal saree",
@@ -1291,7 +1291,7 @@ document.addEventListener("DOMContentLoaded", function () {
         },
 
         green: {
-            number: "03 / 06",
+            number: "03 / 09",
             name: "Traditional Green",
             image: "images/bridal-colour-green.jpg",
             alt: "Bride wearing a traditional green bridal saree",
@@ -1303,7 +1303,7 @@ document.addEventListener("DOMContentLoaded", function () {
         },
 
         pink: {
-            number: "04 / 06",
+            number: "04 / 09",
             name: "Soft Pink",
             image: "images/bridal-colour-pink.jpg",
             alt: "Bride wearing a soft pink bridal saree",
@@ -1315,7 +1315,7 @@ document.addEventListener("DOMContentLoaded", function () {
         },
 
         ivory: {
-            number: "05 / 06",
+            number: "05 / 09",
             name: "Elegant Ivory",
             image: "images/bridal-colour-ivory.jpg",
             alt: "Bride wearing an elegant ivory bridal saree",
@@ -1327,7 +1327,7 @@ document.addEventListener("DOMContentLoaded", function () {
         },
 
         golden: {
-            number: "06 / 06",
+            number: "06 / 09",
             name: "Golden Glow",
             image: "images/bridal-colour-golden.jpg",
             alt: "Bride wearing a golden bridal saree",
@@ -1336,6 +1336,42 @@ document.addEventListener("DOMContentLoaded", function () {
                 "Celebrate your wedding in a luminous look inspired by traditional craftsmanship and the beauty of rich silk.",
             tip:
                 "Pair with detailed zari patterns, classic accessories and a structured traditional drape."
+        },
+
+        wine: {
+            number: "07 / 09",
+            name: "Velvet Wine",
+            image: "images/bridal-colour-maroon.jpg",
+            alt: "Bride wearing a deep wine-toned bridal saree",
+            title: "The Drama of Velvet Wine",
+            description:
+                "A deep wine shade brings a bold, modern richness to evening ceremonies and grand celebrations.",
+            tip:
+                "Pair with antique gold jewellery, intricate zari and a softly contrasting blouse."
+        },
+
+        rose: {
+            number: "08 / 09",
+            name: "Blush Rose",
+            image: "images/bridal-colour-pink.jpg",
+            alt: "Bride wearing a blush rose bridal saree",
+            title: "The Softness of Blush Rose",
+            description:
+                "A warm rose hue creates a romantic bridal palette with a gentle glow that suits day celebrations beautifully.",
+            tip:
+                "Style with delicate gold accents, fine embroidery and fresh floral details."
+        },
+
+        antique: {
+            number: "09 / 09",
+            name: "Antique Gold",
+            image: "images/bridal-colour-golden.jpg",
+            alt: "Bride wearing an antique gold bridal saree",
+            title: "The Glow of Antique Gold",
+            description:
+                "Rich antique gold celebrates traditional craftsmanship with a luminous, heirloom-inspired finish.",
+            tip:
+                "Look for textured zari, heritage motifs and understated jewellery in warm tones."
         }
 
     };
